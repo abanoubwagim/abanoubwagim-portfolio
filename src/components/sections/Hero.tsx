@@ -25,7 +25,7 @@ export default function Hero() {
           {/* Left */}
           <div className="md:col-span-8 space-y-6">
             <h1 className="font-geist text-display-mobile md:text-display-lg text-on-background">
-              Java Backend Developer focused on scalable APIs and maintainable systems.
+              Java Software Engineer focused on scalable APIs and maintainable systems.
             </h1>
 
             <p className="font-inter text-body-lg text-on-surface-variant max-w-2xl">
@@ -63,7 +63,7 @@ export default function Hero() {
                     Abanoub Wagim
                   </h3>
                   <p className="font-mono text-label-mono text-on-surface-variant mt-1">
-                    Java Backend Developer
+                    Java Software Engineer | Spring Boot & Backend Systems
                   </p>
                 </div>
 

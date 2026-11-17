@@ -31,11 +31,12 @@ export default function About() {
             </h2>
             <div className="w-10 h-px bg-primary mb-6" />
             <p className="font-inter text-body-md text-on-surface-variant leading-relaxed">
-              Java Backend Developer focused on building backend systems using Spring Boot. I design and implement REST APIs and backend services with a focus on clean architecture and maintainability.
-            </p>
+              I'm a Java Software Engineer focused on backend development with Java and Spring Boot.
+              I have hands-on experience developing backend systems through professional internship work, collaborative projects, and independent engineering projects.
+             </p>
             <p className="font-inter text-body-md text-on-surface-variant leading-relaxed mt-4">
-              I have experience building systems involving authentication, modular design, real-time communication, and data-driven applications using PostgreSQL and Redis.
-            </p>
+              My work includes REST API development, authentication and authorization, database design, modular architecture, event-driven communication, and real-time systems.
+              I care about writing maintainable code, designing reliable APIs, and understanding the engineering decisions behind the systems I build.            </p>
           </div>
 
           {/* Right: Stack + Principles */}
