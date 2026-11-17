@@ -11,9 +11,26 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'moonbase',
+    title: 'MoonBase: 4 Days to Survive',
+    featured: true,
+    summary:
+      'NASA Space Apps Challenge 2026 project: an educational lunar survival game powered by a stateless Java/Spring Boot backend and a Three.js frontend.',
+    focus:
+      'Backend architecture, deterministic mission simulation, NASA data integration, and production-oriented API reliability.',
+    highlights: [
+      'Built a backend-authoritative stateless API that validates and replays ordered mission decisions deterministically.',
+      'Integrated NASA CCMC DONKI server-side with DTO mapping, bounded timeouts, retry policies, caching, and archived fallback data.',
+      'Separated NASA evidence from game assumptions while preserving scientific source attribution and applicability limitations.',
+      'Implemented request validation, centralized error handling, secure environment configuration, CORS, and security headers.',
+      'Verified the complete four-day mission flow with automated tests, packaged runtime checks, and frontend contract tests.',
+    ],
+    techStack: ['Java', 'Spring Boot', 'REST API', 'NASA DONKI', 'Maven'],
+    githubUrl: 'https://github.com/abanoubwagim/junior-astronaut-mission-trainer',
+  },
+  {
     id: 'unihub',
     title: 'UniHub',
-    featured: true,
     summary:
       'Backend system built with Spring Boot, focusing on modular monolith architecture and event-driven communication.',
     focus: 'Modular monolith architecture, auth flows, async communication, and maintainability.',
