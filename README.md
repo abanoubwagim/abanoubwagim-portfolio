@@ -1,6 +1,6 @@
 # Abanoub Wagim
 
-Java Backend Developer focused on building backend systems using Spring Boot.
+Java Software Engineer focused on building backend systems using Spring Boot.
 
 ## About
 
