@@ -3,7 +3,8 @@ id: string;
 period: string;
 title: string;
 company: string;
-description: string;
+description: string[];
+companyLocation?: string;
 isCurrent: boolean;
 }
 
@@ -13,25 +14,40 @@ id: 'algoora-java-intern',
 period: 'Jul 2026 — Sep 2026',
 title: 'Java Backend Developer Intern',
 company: 'Algoora Systems',
-description: 'Contributed to PIMS, a production Spring Boot microservices platform for pharmacy inventory and order management. Developed and maintained RESTful APIs using Java and Spring Boot, implementing backend features based on OpenAPI specifications and existing business workflows. Worked with Netflix Eureka for service discovery and service-to-service communication, Liquibase for database migrations, and ActiveMQ Artemis for event-driven workflows and service integrations. Debugged existing backend flows, integrated features into the existing codebase, and participated in Agile/Scrum development, code reviews, Git-based workflows, and feature integration.',
+description: [
+'Contributed to PIMS, a production Spring Boot microservices platform for pharmacy inventory and order management.',
+'Developed and maintained 10+ REST APIs across 3 microservices, based on OpenAPI specifications and existing business workflows.',
+'Wrote and applied 15+ Liquibase database migrations for backend features and workflow changes.',
+'Worked with Netflix Eureka and ActiveMQ Artemis (event-driven workflows), using Docker.',
+'Debugged existing backend flows and took part in code reviews in an Agile / Scrum team.',
+],
+companyLocation: 'Cairo, Egypt (Remote)',
 isCurrent: false,
 },
 {
 id: 'ministry-backend',
 period: 'Dec 2025 — Feb 2026',
-title: 'Java Backend Developer Volunteer - BookFairGo',
+title: 'Backend Developer Volunteer - BookFairGo App',
 company: 'Ministry of Youth & Sports of Egypt',
-description:
-'Worked on real-time backend features for BookFairGo, including implementing a WebSocket/STOMP-based notification system for live event updates. Designed an offline-first data flow using SQLite with periodic synchronization to support users in low-connectivity environments. Improved database performance by identifying and resolving N+1 query issues and reducing inefficient joins. Contributed to authentication flows and resolved production issues related to session handling and validation. Collaborated with frontend and QA teams to define and align API contracts, ensuring consistent integration across services. Also supported live deployment activities and addressed critical backend issues during peak traffic to maintain system stability.',
+description: [
+'Contributed to the backend of BookFairGo, a mobile app that reached 892,801 downloads at the Cairo International Book Fair 2026.',
+'Cut API response time from 800ms to 350ms (~56% improvement) with pagination and database indexing, measured in Postman.',
+'Resolved 5 production issues during live operation and fixed bugs in authentication, validation and session handling.',
+'Built offline-first caching with SQLite and periodic synchronization, and real-time notifications with WebSocket.',
+'Supported deployment and monitoring during live event traffic, and worked with frontend and QA teams on API contracts.',
+'Received the Best Volunteer Award (I Volunteer) in recognition of contribution and performance during the project.',
+],
 isCurrent: false,
 },
 {
 id: 'gdsc-mentor',
 period: 'Aug 2023 — Aug 2024',
-title: 'Java Track Mentor & Speaker',
+title: 'Core Team Member – Java Track | Mentor & Speaker',
 company: 'Google Developer Student Clubs',
-description:
-'Java Track Mentor focused on teaching core Java, OOP, and backend fundamentals through workshops and hands-on sessions.',
+description: [
+'Delivered 42+ technical Java sessions and trained 75+ participants.',
+'Taught core Java, OOP and backend fundamentals through workshops and hands-on sessions, and supported students with their projects.',
+],
 isCurrent: false,
 },
 ];

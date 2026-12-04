@@ -6,9 +6,9 @@ export interface Leadership {
 }
 
 export const leadership: Leadership = {
-  title: 'Scout Team Leader',
-  organization: 'St. Mar-Mina Church',
+  title: 'Scout Leader',
+  organization: 'St. Mar-Mina Church – Scout Group',
   period: 'Apr 2025 — Present',
   description:
-    'Lead Up to 50 member scout team within a 300+ member organization, coordinating teams, delegating responsibilities, resolving team issues, and organizing events, camps, and educational activities. Awarded Best Technical Contributor for technical support and problem-solving. Currently contributing as a Java Backend Developer to a scout management application alongside a frontend team.',
+    'Led and mentored youth groups in a scout organization of 300+ members, managing approximately 20 members across age groups. Planned and coordinated events, camps, and educational activities, distributing tasks and driving team execution. Also manage the group\'s online community and produce its photo and video content.',
 };

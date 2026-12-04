@@ -10,6 +10,13 @@ const HERO_TECH_TAGS = ['Java', 'Spring Boot', 'PostgreSQL'];
 
 const FOCUS_LINE = 'Clean architecture · RESTful APIs · Backend systems';
 
+const PROOF_POINTS = [
+  { value: '892,801', caption: 'downloads, BookFairGo backend' },
+  { value: '10+', caption: 'REST APIs across 3 microservices' },
+  { value: '800ms to 350ms', caption: 'API response time' },
+  { value: '286+', caption: 'automated tests, UniHub' },
+];
+
 export default function Hero() {
   const ref = useFadeIn<HTMLElement>();
 
@@ -25,11 +32,11 @@ export default function Hero() {
           {/* Left */}
           <div className="md:col-span-8 space-y-6">
             <h1 className="font-geist text-display-mobile md:text-display-lg text-on-background">
-              Java Software Engineer focused on scalable APIs and maintainable systems.
+              Junior Java Backend Developer building reliable Spring Boot APIs.
             </h1>
 
             <p className="font-inter text-body-lg text-on-surface-variant max-w-2xl">
-              Building REST APIs and scalable backend applications using Java and Spring Boot with a focus on clean architecture and maintainable systems.
+              I build REST APIs and event-driven backends with Java and Spring Boot, with a focus on clean architecture and maintainable code.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">
@@ -39,6 +46,19 @@ export default function Hero() {
               <Button as="a" href="#contact" variant="secondary">
                 Contact Me
               </Button>
+            </div>
+
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-2">
+              {PROOF_POINTS.map(({ value, caption }) => (
+                <div key={value}>
+                  <p className="font-mono text-[18px] text-on-background leading-tight">
+                    {value}
+                  </p>
+                  <p className="font-mono text-label-mono text-on-surface-variant mt-1">
+                    {caption}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -63,7 +83,7 @@ export default function Hero() {
                     Abanoub Wagim
                   </h3>
                   <p className="font-mono text-label-mono text-on-surface-variant mt-1">
-                    Java Software Engineer | Spring Boot & Backend Systems
+                    Junior Java Backend Developer | Spring Boot & Microservices
                   </p>
                 </div>
 

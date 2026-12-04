@@ -5,56 +5,59 @@ export interface Project {
   focus: string;
   highlights: string[];
   techStack: string[];
-  githubUrl: string;
+  githubUrl?: string;
+  repositoryLabel?: string;
+  status?: string;
+  period?: string;
+  focusLine?: string;
   featured?: boolean;
 }
 
 export const projects: Project[] = [
   {
-    id: 'moonbase',
-    title: 'MoonBase: 4 Days to Survive',
-    featured: true,
-    summary:
-      'NASA Space Apps Challenge 2026 project: an educational lunar survival game powered by a stateless Java/Spring Boot backend and a Three.js frontend.',
-    focus:
-      'Backend architecture, deterministic mission simulation, NASA data integration, and production-oriented API reliability.',
-    highlights: [
-      'Built a backend-authoritative stateless API that validates and replays ordered mission decisions deterministically.',
-      'Integrated NASA CCMC DONKI server-side with DTO mapping, bounded timeouts, retry policies, caching, and archived fallback data.',
-      'Separated NASA evidence from game assumptions while preserving scientific source attribution and applicability limitations.',
-      'Implemented request validation, centralized error handling, secure environment configuration, CORS, and security headers.',
-      'Verified the complete four-day mission flow with automated tests, packaged runtime checks, and frontend contract tests.',
-    ],
-    techStack: ['Java', 'Spring Boot', 'REST API', 'NASA DONKI', 'Maven'],
-    githubUrl: 'https://github.com/abanoubwagim/junior-astronaut-mission-trainer',
-  },
-  {
     id: 'unihub',
     title: 'UniHub',
+    featured: true,
     summary:
-      'Backend system built with Spring Boot, focusing on modular monolith architecture and event-driven communication.',
+      'Graduation project: a modular monolith university platform built with Java 21 and Spring Boot (Spring Modulith), connecting students, universities and companies.',
     focus: 'Modular monolith architecture, auth flows, async communication, and maintainability.',
     highlights: [
       'Designed a modular monolith architecture with strict domain separation between core system modules.',
       'Implemented JWT and OAuth2 authentication with role-based access control for multiple user types.',
       'Built event-driven communication using RabbitMQ with durable queues and dead-letter handling.',
       'Enabled real-time notifications using WebSocket/STOMP for asynchronous user updates.',
-      'Used Redis for token management and caching to improve authentication performance.',
-      'Managed PostgreSQL schema evolution using Flyway migrations for safe deployments.'
+      'Reduced API response time from 211ms to 8ms with Redis caching (76% cache hit rate), and used Redis for token management and rate limiting.',
+      'Managed 28 Flyway database migrations and wrote 286+ automated tests with JUnit 5 and Mockito.'
     ],
     techStack: [ 'Java', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'Redis', 'JWT', 'RabbitMQ', 'WebSocket', 'JUnit', 'Mockito', 'Flyway', 'OAuth2', 'Postman', 'Swagger'],
     githubUrl: 'https://github.com/abanoubwagim/unihub',
   },
   {
+    id: 'moonbase',
+    title: 'MoonBase: 4 Days to Survive',
+    summary:
+      'NASA Space Apps Challenge 2026 project: an educational lunar survival game for children aged 7–12, with a Java / Spring Boot backend and a Three.js frontend.',
+    focus:
+      'Decision logic and NASA DONKI data integration.',
+    focusLine:
+      'Team of 5 · My role: backend. Focus: Decision logic and NASA DONKI data integration.',
+    highlights: [
+      'Designed the logic that processes 4 interconnected player decisions and their impact on mission progress.',
+      'Integrated the NASA DONKI API to turn real space data into gameplay outcomes, keeping scientific facts separate from game mechanics.',
+      'Received the Galactic Problem Solver certificate.',
+    ],
+    techStack: ['Java', 'Spring Boot', 'REST API', 'NASA DONKI', 'Maven'],
+    githubUrl: 'https://github.com/abanoubwagim/junior-astronaut-mission-trainer',
+  },
+  {
     id: 'scout-management',
     title: 'Scout Management System',
     summary:
-      'A web-based system for managing scout members, attendance, activities, and daily operations.',
+      'v1 prototype (2025): Spring Boot backend for managing scout members, attendance, activities and fees. I built the backend; the frontend was built by a teammate.',
     focus:
       'QR-based attendance workflows, clean admin operations, and structured reporting.',
     highlights: [
       'QR attendance flow with late detection and category-based tracking.',
-      'Member, activity, and financial management with validation and export support.',
       'Admin authentication, database backup, and WhatsApp communication workflows.',
     ],
     techStack: ['Java', 'Spring Boot', 'SQLite'],

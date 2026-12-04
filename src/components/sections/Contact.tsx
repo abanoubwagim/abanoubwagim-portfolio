@@ -72,7 +72,7 @@ export default function Contact() {
               Get in Touch
             </h2>
             <p className="font-inter text-body-md text-on-surface-variant">
-              Interested in collaboration or have a project in mind? Let's discuss backend solutions.
+              Hiring for a junior Java backend role or have a project in mind? Let's talk.
             </p>
           </div>
 
@@ -157,7 +157,7 @@ export default function Contact() {
               {/* Submit row */}
               <div className="pt-4 flex justify-between items-center">
                 <span className="font-mono text-xs text-on-surface-variant italic">
-                  Open to backend engineering opportunities.
+                  Open to Junior Java Backend roles
                 </span>
                 <Button
                   as="button"
@@ -180,6 +180,17 @@ export default function Contact() {
               </div>
             </form>
           )}
+
+          <p className="font-mono text-xs text-on-surface-variant text-center mt-4">
+            Prefer email?{' '}
+            <a href="mailto:abanoubwagim@gmail.com" className="text-primary hover:underline">
+              abanoubwagim@gmail.com
+            </a>{' '}
+            ·{' '}
+            <a href="https://www.linkedin.com/in/abanoubwagim" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+              LinkedIn
+            </a>
+          </p>
 
         </div>
       </Container>

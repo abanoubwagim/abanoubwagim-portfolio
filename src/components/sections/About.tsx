@@ -7,9 +7,9 @@ const CORE_STACK = [
 ];
 
 const PRINCIPLES = [
-  'I focus on applying clean architecture principles to keep systems maintainable over time rather than optimizing for short-term delivery.',
-  'I design APIs with consistency and clarity to ensure they are easy to integrate and evolve.',
-  'I consider performance and scalability during system and database design, especially in backend services built with Spring Boot and relational databases.',
+  'I choose the simplest architecture that solves the problem. In UniHub I chose a modular monolith over microservices to keep module boundaries clear without distributed-system complexity.',
+  'I design APIs for clarity and easy integration. At Algoora I worked with OpenAPI specifications, and at BookFairGo with API contracts shared with frontend and QA teams.',
+  'I measure performance before and after changes. At BookFairGo I cut response time from 800ms to 350ms with pagination and indexes, and in UniHub from 211ms to 8ms with Redis caching.',
 ];
 
 export default function About() {
@@ -31,12 +31,11 @@ export default function About() {
             </h2>
             <div className="w-10 h-px bg-primary mb-6" />
             <p className="font-inter text-body-md text-on-surface-variant leading-relaxed">
-              I'm a Java Software Engineer focused on backend development with Java and Spring Boot.
-              I have hands-on experience developing backend systems through professional internship work, collaborative projects, and independent engineering projects.
+              I'm a junior Java backend developer focused on Spring Boot, REST APIs and microservices. I've always been curious about what happens behind the screen: a single tap in an app can trigger APIs, database changes, authentication checks and messages between services, and making all of that work reliably is what I enjoy most.
              </p>
             <p className="font-inter text-body-md text-on-surface-variant leading-relaxed mt-4">
-              My work includes REST API development, authentication and authorization, database design, modular architecture, event-driven communication, and real-time systems.
-              I care about writing maintainable code, designing reliable APIs, and understanding the engineering decisions behind the systems I build.            </p>
+              My Business Information Systems degree taught me to see software as a solution to a business problem, so I start by understanding the workflow and edge cases before writing code. I've worked on a production microservices platform at Algoora, on the backend of a mobile app with 892,801 downloads, and on projects like my graduation project UniHub and a scout management system.
+            </p>
           </div>
 
           {/* Right: Stack + Principles */}

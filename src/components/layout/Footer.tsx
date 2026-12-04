@@ -20,7 +20,7 @@ export default function Footer() {
             </span>
 
             <span className="font-mono text-[11px] text-on-surface-variant uppercase tracking-wider mt-1">
-              Java Backend Developer
+              JUNIOR JAVA BACKEND DEVELOPER
             </span>
           </div>
 

@@ -58,6 +58,11 @@ export default function Education() {
                   {item.highlight}
                 </p>
               )}
+              {item.additional && (
+                <p className="font-inter text-[14px] text-on-surface-variant leading-relaxed">
+                  {item.additional}
+                </p>
+              )}
             </div>
           ))}
         </div>

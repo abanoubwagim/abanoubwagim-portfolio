@@ -4,27 +4,29 @@ export function useActiveSection(sectionIds: string[]): string {
   const [activeSection, setActiveSection] = useState<string>(sectionIds[0] ?? '');
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
-        });
-      },
-      {
-        // Fire when the section crosses the top 40 % of the viewport
-        rootMargin: '-10% 0px -85% 0px',
-        threshold: 0,
-      },
-    );
+    const updateActiveSection = () => {
+      const navbarHeight = document.getElementById('main-nav')?.getBoundingClientRect().height ?? 0;
+      const position = window.scrollY + navbarHeight + 1;
+      let currentSection = sectionIds[0] ?? '';
 
-    sectionIds.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
+      sectionIds.forEach((id) => {
+        const section = document.getElementById(id);
+        if (section && section.getBoundingClientRect().top + window.scrollY <= position) {
+          currentSection = id;
+        }
+      });
 
-    return () => observer.disconnect();
+      setActiveSection(currentSection);
+    };
+
+    updateActiveSection();
+    window.addEventListener('scroll', updateActiveSection, { passive: true });
+    window.addEventListener('resize', updateActiveSection);
+
+    return () => {
+      window.removeEventListener('scroll', updateActiveSection);
+      window.removeEventListener('resize', updateActiveSection);
+    };
   }, [sectionIds]);
 
   return activeSection;

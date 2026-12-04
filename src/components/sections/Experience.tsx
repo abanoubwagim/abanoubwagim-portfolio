@@ -8,7 +8,8 @@ interface TimelineEntry {
   period: string;
   title: string;
   subtitle: string;
-  description: string;
+  description: string[];
+  companyLocation?: string;
   isCurrent?: boolean;
 }
 
@@ -36,10 +37,23 @@ function TimelineGroup({ entries }: { entries: TimelineEntry[] }) {
           </h4>
           <p className="font-inter text-[13px] text-on-surface-variant mb-2">
             {entry.subtitle}
+            {entry.companyLocation && (
+              <span className="font-mono text-[11px] ml-2">
+                {entry.companyLocation}
+              </span>
+            )}
           </p>
-          <p className="font-inter text-[13px] leading-relaxed max-w-[65ch] text-on-surface-variant leading-relaxed">
-            {entry.description}
-          </p>
+          <ul className="space-y-2 max-w-[65ch]">
+            {entry.description.map((bullet) => (
+              <li
+                key={bullet}
+                className="flex items-start gap-3 font-inter text-[13px] leading-relaxed text-on-surface-variant"
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-[5px] shrink-0" />
+                {bullet}
+              </li>
+            ))}
+          </ul>
         </div>
       ))}
     </div>
@@ -117,6 +131,7 @@ export default function Experience({ experience, training, leadership }: Experie
             title: e.title,
             subtitle: e.company,
             description: e.description,
+            companyLocation: e.companyLocation,
             isCurrent: e.isCurrent,
           }))}
         />
@@ -127,7 +142,7 @@ export default function Experience({ experience, training, leadership }: Experie
       {/* Training cards */}
       <div>
         <h3 className="font-mono text-label-mono text-on-surface-variant uppercase tracking-wider mb-5">
-          Training & Internships
+          TRAINING & PROGRAMS
         </h3>
         <TrainingCards items={training} />
       </div>

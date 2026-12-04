@@ -6,6 +6,7 @@ export interface EducationItem {
   period: string;
   grade?: string;
   highlight: string;
+  additional?: string;
 }
 
 export const education: EducationItem[] = [
@@ -18,5 +19,7 @@ export const education: EducationItem[] = [
     grade: 'GPA: 3.03 / 4.00 (Very Good)',
     highlight:
       'Focused on software development, backend engineering, database systems, and software architecture.',
+    additional:
+      'Led a 5-member graduation project team, coordinating development tasks and reviewing code contributions.',
   },
 ];

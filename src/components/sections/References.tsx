@@ -19,7 +19,7 @@ export default function References() {
             References
           </h2>
           <p className="font-inter text-body-md text-on-surface-variant">
-            What colleagues and managers say about working with me.
+            Excerpts from written recommendation letters by my professors and scout leader
           </p>
         </div>
 

@@ -10,17 +10,22 @@ function CardFooter({ project }: { project: Project }) {
   return (
     <div className="pt-4 border-t border-outline-variant/20 flex flex-col gap-2">
       <p className="font-mono text-[11px] text-on-surface-variant">
-        <span className="text-on-background">Focus: </span>
-        {project.focus}
+        {project.focusLine ? project.focusLine : <><span className="text-on-background">Focus: </span>{project.focus}</>}
       </p>
-      <a
-        href={project.githubUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="font-mono text-[12px] text-primary hover:underline transition-colors w-fit"
-      >
-        View Repository →
-      </a>
+      {project.githubUrl ? (
+        <a
+          href={project.githubUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-[12px] text-primary hover:underline transition-colors w-fit"
+        >
+          View Repository →
+        </a>
+      ) : project.repositoryLabel ? (
+        <p className="font-mono text-[12px] text-on-surface-variant w-fit">
+          {project.repositoryLabel}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -32,11 +37,25 @@ function FeaturedCard({ project }: ProjectCardProps) {
 
       {/* Title + summary */}
       <div className="mb-6">
-        <div className="inline-flex items-center rounded border border-primary/20 bg-primary/5 px-2.5 py-1 mb-3">
-          <span className="font-mono text-[10px] text-primary uppercase tracking-wider">
-            Featured Project
-          </span>
+        <div className="flex flex-wrap items-center gap-2 mb-3">
+          <div className="inline-flex items-center rounded border border-primary/20 bg-primary/5 px-2.5 py-1">
+            <span className="font-mono text-[10px] text-primary uppercase tracking-wider">
+              GRADUATION PROJECT
+            </span>
+          </div>
+          {project.status && (
+            <div className="inline-flex items-center rounded border border-primary/20 bg-primary/5 px-2.5 py-1">
+              <span className="font-mono text-[10px] text-primary uppercase tracking-wider">
+                {project.status}
+              </span>
+            </div>
+          )}
         </div>
+        {project.period && (
+          <p className="font-mono text-[11px] text-on-surface-variant mb-2">
+            {project.period}
+          </p>
+        )}
         <h3 className="font-geist text-headline-md text-on-background mb-2">
           {project.title}
         </h3>
@@ -80,6 +99,18 @@ function RegularCard({ project }: ProjectCardProps) {
 
       {/* Title + summary */}
       <div className="mb-4">
+        {project.status && (
+          <div className="inline-flex items-center rounded border border-primary/20 bg-primary/5 px-2.5 py-1 mb-3">
+            <span className="font-mono text-[10px] text-primary uppercase tracking-wider">
+              {project.status}
+            </span>
+          </div>
+        )}
+        {project.period && (
+          <p className="font-mono text-[11px] text-on-surface-variant mb-2">
+            {project.period}
+          </p>
+        )}
         <h3 className="font-geist text-headline-md text-on-background mb-2">
           {project.title}
         </h3>

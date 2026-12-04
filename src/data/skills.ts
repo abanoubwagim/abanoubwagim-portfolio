@@ -10,6 +10,8 @@ export const skills: SkillCategory[] = [
     name: 'Backend',
     items: [
       'Java',
+      'OOP',
+      'SQL',
       'Spring Boot',
       'Spring MVC',
       'Spring Security',
@@ -34,7 +36,6 @@ export const skills: SkillCategory[] = [
       'Modular Monolith',
       'Event-Driven Architecture',
       'Clean Architecture',
-      'Service Discovery',
     ],
   },
 
@@ -67,7 +68,6 @@ export const skills: SkillCategory[] = [
     items: [
       'JUnit 5',
       'Mockito',
-      'Unit Testing',
     ],
   },
 
@@ -78,24 +78,11 @@ export const skills: SkillCategory[] = [
       'Docker',
       'Git',
       'GitHub',
-      'Azure DevOps',
       'Maven',
       'Postman',
       'Apidog',
       'IntelliJ IDEA',
-    ],
-  },
-
-  {
-    id: 'additional',
-    name: 'Additional',
-    items: [
-      'Angular',
-      'JavaScript',
-      'HTML',
-      'CSS',
-      'Bootstrap',
-      'Flutter',
+      'Agile / Scrum',
     ],
   },
 ];
