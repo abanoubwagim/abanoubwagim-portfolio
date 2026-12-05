@@ -2,8 +2,6 @@ import { useFadeIn } from '../../hooks/useFadeIn';
 import Badge from '../ui/Badge';
 import Button from '../ui/Button';
 import Container from '../layout/Container';
-import avatarImage from '../../../images/avatar.webp';
-import cvPdf from '../../../cv/Abanoub_Wagim.pdf';
 
 
 const HERO_TECH_TAGS = ['Java', 'Spring Boot', 'PostgreSQL'];
@@ -71,7 +69,7 @@ export default function Hero() {
                 {/* Avatar */}
                 <div className="w-32 h-32 md:w-36 md:h-36 rounded-2xl overflow-hidden border border-outline-variant/40 bg-surface-container-high flex items-center justify-center shrink-0">
                   <img
-                    src={avatarImage}
+                    src="/images/avatar.webp"
                     alt="Abanoub Wagim"
                     className="w-full h-full object-cover scale-[1.02]"
                   />
@@ -105,7 +103,7 @@ export default function Hero() {
                 <div className="pt-2">
                   <Button 
                     as="a"
-                    href={cvPdf}
+                    href="/cv/Abanoub_Wagim.pdf"
                     variant="secondary"
                     target="_blank"
                     rel="noopener noreferrer"
