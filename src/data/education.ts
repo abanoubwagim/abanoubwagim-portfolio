@@ -16,10 +16,10 @@ export const education: EducationItem[] = [
     institution: 'Higher Institute for Specific Studies',
     location: 'Giza, Egypt',
     period: '2022 - 2026',
-    grade: 'GRADE: (Very Good)',
+    grade: 'Grade: Very Good',
     highlight:
       'Focused on software development, backend engineering, database systems, and software architecture.',
     additional:
-      'Led a 5-member graduation project team, coordinating development tasks and reviewing code contributions. Graduation project: UniHub, a modular monolith platform built with Java 21 and Spring Boot.',
+      'Led a 5-member graduation project team. Built the entire backend, including authentication and the auth-flow frontend. Graduation project: UniHub, a modular monolith platform built with Java 21 and Spring Boot.',
   },
 ];
