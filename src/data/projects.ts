@@ -27,7 +27,7 @@ export const projects: Project[] = [
       'Built event-driven communication using RabbitMQ with durable queues and dead-letter handling.',
       'Enabled real-time notifications using WebSocket/STOMP for asynchronous user updates.',
       'Reduced API response time from 211ms to 8ms with Redis caching (76% cache hit rate), and used Redis for token management and rate limiting.',
-      'Managed 28 Flyway database migrations and wrote 286+ automated tests with JUnit 5 and Mockito.'
+      'Managed 28 Flyway database migrations and wrote unit tests with JUnit 5 and Mockito.'
     ],
     techStack: [ 'Java', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'Redis', 'JWT', 'RabbitMQ', 'WebSocket', 'JUnit', 'Mockito', 'Flyway', 'OAuth2', 'Postman', 'Swagger'],
     githubUrl: 'https://github.com/abanoubwagim/unihub',
