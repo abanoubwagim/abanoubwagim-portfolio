@@ -1,5 +1,5 @@
 # Abanoub Wagim
-> Junior Java backend developer in Giza, Egypt. Spring Boot, REST APIs and microservices. Open to Egypt-based and remote roles.
+> Junior Java backend developer in Giza, Egypt. Spring Boot, REST APIs and microservices.
 
 ## Profiles
 - [Portfolio](https://abanoubwagim.vercel.app/)
