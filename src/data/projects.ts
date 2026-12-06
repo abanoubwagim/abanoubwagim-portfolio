@@ -22,13 +22,10 @@ export const projects: Project[] = [
       'Graduation project: a modular monolith university platform built with Java 21 and Spring Boot (Spring Modulith), connecting students, universities and companies.',
     focus: 'Modular monolith architecture, auth flows, async communication, and maintainability.',
     highlights: [
-      'Designed a modular monolith architecture with strict domain separation between core system modules.',
-      'Implemented JWT and OAuth2 authentication with role-based access control for multiple user types.',
-      'Built event-driven communication using RabbitMQ with durable queues and dead-letter handling.',
-      'Enabled real-time notifications using WebSocket/STOMP for asynchronous user updates.',
-      'Reduced API response time from 211ms to 8ms with Redis caching (76% cache hit rate), and used Redis for token management and rate limiting.',
-      'Managed 28 Flyway database migrations and wrote unit tests with JUnit 5 and Mockito.'
-    ],
+      'Built the entire backend of a modular monolith with 6 modules and enforced boundaries.',
+      'Implemented JWT and OAuth2 (Google, Microsoft) authentication with Redis-backed token blacklist and per-IP login rate limiting.',
+      'Built event-driven communication between modules with RabbitMQ and the Outbox pattern, plus real-time chat and notifications over WebSocket / STOMP.',
+      'Cut API response time from 211ms to 8ms with Redis caching (76% cache hit rate); managed 28 Flyway migrations and added unit tests with JUnit 5 and Mockito.'    ],
     techStack: [ 'Java', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'Redis', 'JWT', 'RabbitMQ', 'WebSocket', 'JUnit', 'Mockito', 'Flyway', 'OAuth2', 'Postman', 'Swagger'],
     githubUrl: 'https://github.com/abanoubwagim/unihub',
   },
@@ -42,8 +39,9 @@ export const projects: Project[] = [
     focusLine:
       'Team of 5 · My role: backend. Focus: Decision logic and NASA DONKI data integration.',
     highlights: [
-      'Designed the logic that processes 4 interconnected player decisions and their impact on mission progress.',
-      'Integrated the NASA DONKI API to turn real space data into gameplay outcomes, keeping scientific facts separate from game mechanics.',
+      'Designed and implemented backend decision-making and result logic for an interactive lunar survival game.',
+      'Integrated NASA DONKI API to support evidence-based game decisions and statistics.',
+      'Collaborated with a multidisciplinary team to deliver the project during the hackathon',
       'Received the Galactic Problem Solver certificate.',
     ],
     techStack: ['Java', 'Spring Boot', 'REST API', 'NASA DONKI', 'Maven'],
