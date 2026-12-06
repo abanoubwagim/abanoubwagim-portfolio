@@ -51,7 +51,7 @@ export default function Navbar() {
       id="main-nav"
       className="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300"
     >
-      <div className="flex justify-between items-center max-w-container mx-auto px-gutter h-16">
+      <div className="flex justify-between items-center max-w-container mx-auto px-gutter py-2 min-h-[64px]">
         {/* Logo */}
         <a href="#home" className="font-geist text-headline-md tracking-tighter text-primary">
           Abanoub Wagim
@@ -66,7 +66,7 @@ export default function Navbar() {
           ))}
           <a
             href="#contact"
-            className="bg-primary text-on-primary px-4 py-2 min-h-12 rounded font-mono text-label-mono hover:bg-on-primary-fixed-variant transition-colors ml-4"
+            className="inline-flex items-center justify-center bg-primary text-on-primary px-4 py-2 min-h-12 rounded font-mono text-label-mono hover:bg-on-primary-fixed-variant transition-colors"
           >
             Hire Me
           </a>
