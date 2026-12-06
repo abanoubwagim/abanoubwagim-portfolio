@@ -13,7 +13,7 @@ interface FormState {
 }
 
 const inputBase =
-  'w-full bg-transparent border-b border-outline-variant focus:border-primary px-0 py-2 font-inter text-body-md text-on-background transition-colors placeholder:text-on-surface-variant/50';
+  'w-full bg-transparent border-b border-outline-variant focus:border-primary px-0 py-2 font-inter text-body-md text-on-background transition-colors placeholder:text-on-surface-variant';
 
 export default function Contact() {
   const ref = useFadeIn<HTMLElement>();

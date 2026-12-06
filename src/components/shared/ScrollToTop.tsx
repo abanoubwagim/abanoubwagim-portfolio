@@ -18,7 +18,7 @@ export default function ScrollToTop() {
       aria-label="Scroll to top"
       className={[
         'fixed bottom-8 right-8 z-50',
-        'w-10 h-10 rounded-full',
+        'w-12 h-12 rounded-full',
         'bg-primary text-on-primary',
         'flex items-center justify-center',
         'shadow-md hover:bg-on-primary-fixed-variant',

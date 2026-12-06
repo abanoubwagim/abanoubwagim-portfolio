@@ -80,16 +80,16 @@ export default function Hero() {
 
                 {/* Name & role */}
                 <div>
-                  <h3 className="font-geist text-headline-md text-on-background">
+                  <p className="font-geist text-headline-md text-on-background">
                     Abanoub Wagim
-                  </h3>
+                  </p>
                   <p className="font-mono text-label-mono text-on-surface-variant mt-1">
                     Junior Java Backend Developer | Spring Boot & Microservices
                   </p>
                 </div>
 
                 {/* Focus line */}
-                <p className="font-inter text-[13px] text-on-surface-variant/70 leading-relaxed">
+                <p className="font-inter text-[13px] text-on-surface-variant leading-relaxed">
                   {FOCUS_LINE}
                 </p>
 

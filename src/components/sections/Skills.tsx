@@ -15,9 +15,9 @@ export default function Skills({ categories }: SkillsProps) {
       <div className="space-y-6">
         {categories.map(({ id, name, items }) => (
           <div key={id}>
-            <h4 className="font-mono text-label-mono text-on-surface-variant mb-3 uppercase tracking-wider">
+            <h3 className="font-mono text-label-mono text-on-surface-variant mb-3 uppercase tracking-wider">
               {name}
-            </h4>
+            </h3>
             <div className="flex flex-wrap gap-2">
               {items.map((skill) => (
                 <Badge key={skill} variant="skill">

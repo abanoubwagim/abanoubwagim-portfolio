@@ -39,8 +39,8 @@ export default function Navbar() {
   const mobileLinkClass = useCallback(
     (sectionId: string) =>
       sectionId === activeSection
-        ? 'font-inter text-body-md text-primary font-semibold'
-        : 'font-inter text-body-md text-on-surface-variant',
+        ? 'font-inter text-body-md text-primary font-semibold min-h-12 flex items-center'
+        : 'font-inter text-body-md text-on-surface-variant min-h-12 flex items-center',
     [activeSection],
   );
 
@@ -66,7 +66,7 @@ export default function Navbar() {
           ))}
           <a
             href="#contact"
-            className="bg-primary text-on-primary px-4 py-2 rounded font-mono text-label-mono hover:bg-on-primary-fixed-variant transition-colors ml-4"
+            className="bg-primary text-on-primary px-4 py-2 min-h-12 rounded font-mono text-label-mono hover:bg-on-primary-fixed-variant transition-colors ml-4"
           >
             Hire Me
           </a>
@@ -74,7 +74,7 @@ export default function Navbar() {
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden text-on-surface-variant p-2"
+          className="md:hidden text-on-surface-variant min-h-12 min-w-12 inline-flex items-center justify-center"
           onClick={toggleMobile}
           aria-label="Toggle navigation menu"
           aria-expanded={mobileOpen}
@@ -102,7 +102,7 @@ export default function Navbar() {
             ))}
             <a
               href="#contact"
-              className="bg-primary text-on-primary px-4 py-2 rounded font-mono text-label-mono text-center mt-2"
+              className="bg-primary text-on-primary min-h-12 px-4 py-2 rounded font-mono text-label-mono text-center mt-2 inline-flex items-center justify-center"
               onClick={closeMobile}
             >
               Hire Me
