@@ -33,6 +33,10 @@ export default function Hero() {
               Junior Java Backend Developer building reliable Spring Boot APIs.
             </h1>
 
+            <p className="font-mono text-label-mono text-on-surface-variant">
+              Giza, Egypt · Open to Egypt-based and remote roles
+            </p>
+
             <p className="font-inter text-body-lg text-on-surface-variant max-w-2xl">
               I build REST APIs and event-driven backends with Java and Spring Boot, with a focus on clean architecture and maintainable code.
             </p>
