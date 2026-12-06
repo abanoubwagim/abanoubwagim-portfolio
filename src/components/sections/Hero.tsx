@@ -34,10 +34,6 @@ export default function Hero() {
               {site.heroHeadline}
             </h1>
 
-            <p className="font-mono text-label-mono text-on-surface-variant">
-              {site.locationAvailability}
-            </p>
-
             <p className="font-inter text-body-lg text-on-surface-variant max-w-2xl">
               I build REST APIs and event-driven backends with Java and Spring Boot, with a focus on clean architecture and maintainable code.
             </p>

@@ -17,7 +17,6 @@ export const site = {
     country: 'Egypt',
     countryCode: 'EG',
   },
-  locationAvailability: 'Giza, Egypt · Open to Egypt-based and remote roles',
   email,
   urls: {
     canonical: canonicalUrl,
