@@ -71,6 +71,9 @@ export default function Hero() {
                   <img
                     src="/images/avatar.webp"
                     alt="Abanoub Wagim"
+                    width={500}
+                    height={500}
+                    fetchPriority="high"
                     className="w-full h-full object-cover scale-[1.02]"
                   />
                 </div>

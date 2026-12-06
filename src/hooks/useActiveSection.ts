@@ -1,31 +1,42 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export function useActiveSection(sectionIds: string[]): string {
   const [activeSection, setActiveSection] = useState<string>(sectionIds[0] ?? '');
+  const frameId = useRef<number | null>(null);
 
   useEffect(() => {
+    const sections = sectionIds
+      .map((id) => document.getElementById(id))
+      .filter((section): section is HTMLElement => section !== null);
+
     const updateActiveSection = () => {
+      frameId.current = null;
       const navbarHeight = document.getElementById('main-nav')?.getBoundingClientRect().height ?? 0;
-      const position = window.scrollY + navbarHeight + 1;
-      let currentSection = sectionIds[0] ?? '';
+      const position = navbarHeight + 1;
+      let currentSection = sections[0]?.id ?? '';
 
-      sectionIds.forEach((id) => {
-        const section = document.getElementById(id);
-        if (section && section.getBoundingClientRect().top + window.scrollY <= position) {
-          currentSection = id;
-        }
-      });
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top > position) break;
+        currentSection = section.id;
+      }
 
-      setActiveSection(currentSection);
+      setActiveSection((current) => current === currentSection ? current : currentSection);
     };
 
-    updateActiveSection();
-    window.addEventListener('scroll', updateActiveSection, { passive: true });
-    window.addEventListener('resize', updateActiveSection);
+    const scheduleUpdate = () => {
+      if (frameId.current === null) {
+        frameId.current = window.requestAnimationFrame(updateActiveSection);
+      }
+    };
+
+    scheduleUpdate();
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate);
 
     return () => {
-      window.removeEventListener('scroll', updateActiveSection);
-      window.removeEventListener('resize', updateActiveSection);
+      window.removeEventListener('scroll', scheduleUpdate);
+      window.removeEventListener('resize', scheduleUpdate);
+      if (frameId.current !== null) window.cancelAnimationFrame(frameId.current);
     };
   }, [sectionIds]);
 
