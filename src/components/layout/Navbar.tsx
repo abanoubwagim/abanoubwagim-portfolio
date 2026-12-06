@@ -58,7 +58,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-8" aria-label="Main navigation">
+        <nav className="hidden xl:flex items-center gap-8" aria-label="Main navigation">
           {memoedLinks.map(({ label, href, sectionId }) => (
             <a key={sectionId} href={href} className={linkClass(sectionId)}>
               {label}
@@ -72,9 +72,16 @@ export default function Navbar() {
           </a>
         </nav>
 
+        <a
+          href="#contact"
+          className="hidden md:inline-flex xl:hidden min-h-12 items-center justify-center bg-primary text-on-primary px-4 py-2 rounded font-mono text-label-mono hover:bg-on-primary-fixed-variant transition-colors"
+        >
+          Hire Me
+        </a>
+
         {/* Mobile hamburger */}
         <button
-          className="md:hidden text-on-surface-variant min-h-12 min-w-12 inline-flex items-center justify-center"
+          className="xl:hidden text-on-surface-variant min-h-12 min-w-12 inline-flex items-center justify-center"
           onClick={toggleMobile}
           aria-label="Toggle navigation menu"
           aria-expanded={mobileOpen}
@@ -86,7 +93,7 @@ export default function Navbar() {
       {/* Mobile dropdown */}
       {mobileOpen && (
         <nav
-          className="md:hidden bg-surface border-b border-outline-variant/30"
+          className="xl:hidden bg-surface border-b border-outline-variant/30"
           aria-label="Mobile navigation"
         >
           <div className="flex flex-col px-gutter py-4 gap-4">
