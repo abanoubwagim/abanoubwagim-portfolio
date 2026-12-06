@@ -11,7 +11,7 @@ export const site = {
   heroHeadline: `${role} building reliable Spring Boot APIs.`,
   description:
     'Junior Java backend developer in Giza, Egypt. Spring Boot, REST APIs and microservices. Open to Egypt-based and remote roles.',
-  siteName: `${name} Portfolio`,
+  siteName: name,
   location: {
     city: 'Giza',
     country: 'Egypt',
@@ -67,5 +67,6 @@ export const websiteStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: site.siteName,
+  alternateName: ['Abanoub Wagim Portfolio', 'abanoubwagim.vercel.app'],
   url: site.urls.canonical,
 };
