@@ -13,7 +13,7 @@ const PROOF_POINTS = [
   { value: '892,801', caption: 'downloads, BookFairGo backend' },
   { value: '10+', caption: 'REST APIs across 3 microservices' },
   { value: '800ms to 350ms', caption: 'API response time' },
-  { value: '6', caption: 'modules with enforced boundaries, UniHub' },
+  { value: '15+', caption: 'Liquibase database migrations, Algoora' },
 ];
 
 export default function Hero() {
