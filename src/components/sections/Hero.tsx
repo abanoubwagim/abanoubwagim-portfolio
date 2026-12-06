@@ -2,6 +2,7 @@ import { useFadeIn } from '../../hooks/useFadeIn';
 import Badge from '../ui/Badge';
 import Button from '../ui/Button';
 import Container from '../layout/Container';
+import { site } from '../../data/site';
 
 
 const HERO_TECH_TAGS = ['Java', 'Spring Boot', 'PostgreSQL'];
@@ -30,11 +31,11 @@ export default function Hero() {
           {/* Left */}
           <div className="md:col-span-8 space-y-6">
             <h1 className="font-geist text-display-mobile md:text-display-lg text-on-background">
-              Junior Java Backend Developer building reliable Spring Boot APIs.
+              {site.heroHeadline}
             </h1>
 
             <p className="font-mono text-label-mono text-on-surface-variant">
-              Giza, Egypt · Open to Egypt-based and remote roles
+              {site.locationAvailability}
             </p>
 
             <p className="font-inter text-body-lg text-on-surface-variant max-w-2xl">
@@ -73,7 +74,7 @@ export default function Hero() {
                 {/* Avatar */}
                 <div className="w-32 h-32 md:w-36 md:h-36 rounded-2xl overflow-hidden border border-outline-variant/40 bg-surface-container-high flex items-center justify-center shrink-0">
                   <img
-                    src="/images/avatar.webp"
+                    src={site.urls.avatar}
                     alt="Abanoub Wagim"
                     width={500}
                     height={500}
@@ -85,10 +86,10 @@ export default function Hero() {
                 {/* Name & role */}
                 <div>
                   <p className="font-geist text-headline-md text-on-background">
-                    Abanoub Wagim
+                    {site.name}
                   </p>
                   <p className="font-mono text-label-mono text-on-surface-variant mt-1">
-                    Junior Java Backend Developer | Spring Boot & Microservices
+                    {site.role} | Spring Boot & Microservices
                   </p>
                 </div>
 
@@ -110,7 +111,7 @@ export default function Hero() {
                 <div className="pt-2">
                   <Button 
                     as="a"
-                    href="/cv/Abanoub_Wagim.pdf"
+                    href={site.urls.cv}
                     variant="secondary"
                     target="_blank"
                     rel="noopener noreferrer"

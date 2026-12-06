@@ -1,9 +1,10 @@
 import SocialLinks from '../shared/SocialLinks';
 import type { SocialLink } from '../shared/SocialLinks';
+import { site } from '../../data/site';
 
 const SOCIAL_LINKS: SocialLink[] = [
-  { label: 'GitHub', href: 'https://github.com/abanoubwagim' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/abanoubwagim' },
+  { label: 'GitHub', href: site.urls.github },
+  { label: 'LinkedIn', href: site.urls.linkedin },
 ];
 
 export default function Footer() {
@@ -16,11 +17,11 @@ export default function Footer() {
           {/* Name */}
           <div className="flex flex-col items-center md:items-start">
             <span className="font-geist text-[15px] text-on-background">
-              Abanoub Wagim
+              {site.name}
             </span>
 
             <span className="font-mono text-[11px] text-on-surface-variant uppercase tracking-wider mt-1">
-              JUNIOR JAVA BACKEND DEVELOPER
+              {site.role.toUpperCase()}
             </span>
           </div>
 

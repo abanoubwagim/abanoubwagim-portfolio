@@ -3,6 +3,7 @@ import { useFadeIn } from '../../hooks/useFadeIn';
 import Button from '../ui/Button';
 import Icon from '../ui/Icon';
 import Container from '../layout/Container';
+import { site } from '../../data/site';
 
 const FORMSPREE_URL = 'https://formspree.io/f/xpqerlwg';
 
@@ -183,11 +184,11 @@ export default function Contact() {
 
           <p className="font-mono text-xs text-on-surface-variant text-center mt-4">
             Prefer email?{' '}
-            <a href="mailto:abanoubwagim@gmail.com" className="text-primary hover:underline">
-              abanoubwagim@gmail.com
+            <a href={site.urls.email} className="text-primary hover:underline">
+              {site.email}
             </a>{' '}
             ·{' '}
-            <a href="https://www.linkedin.com/in/abanoubwagim" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+            <a href={site.urls.linkedin} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
               LinkedIn
             </a>
           </p>
