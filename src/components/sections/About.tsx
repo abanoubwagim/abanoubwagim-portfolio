@@ -31,10 +31,10 @@ export default function About() {
             </h2>
             <div className="w-10 h-px bg-primary mb-6" />
             <p className="font-inter text-body-md text-on-surface-variant leading-relaxed">
-              I'm a junior Java backend developer focused on Spring Boot, REST APIs and microservices. I've always been curious about what happens behind the screen: a single tap in an app can trigger APIs, database changes, authentication checks and messages between services, and making all of that work reliably is what I enjoy most.
+              The app whose backend I contributed to reached 892,801 downloads at the Cairo International Book Fair 2026. I'm a junior Java backend developer focused on Spring Boot, REST APIs and microservices. I've always been curious about what happens behind the screen: a single tap in an app can trigger APIs, database changes, authentication checks and messages between services, and making all of that work reliably is what I enjoy most.
              </p>
             <p className="font-inter text-body-md text-on-surface-variant leading-relaxed mt-4">
-              My Business Information Systems degree taught me to see software as a solution to a business problem, so I start by understanding the workflow and edge cases before writing code. I've worked on a production microservices platform at Algoora, on the backend of a mobile app with 892,801 downloads, and on projects like my graduation project UniHub and a scout management system.
+               My Business Information Systems degree taught me to see software as a solution to a business problem, so I start by understanding the workflow and edge cases before writing code. Beyond that app, I've worked on a production microservices platform at Algoora and built my graduation project UniHub and a scout management system.
             </p>
           </div>
 
