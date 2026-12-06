@@ -1,6 +1,6 @@
-# Abanoub Wagim
+# Abanoub Wagim — Junior Java Backend Developer
 
-Java Software Engineer focused on building backend systems using Spring Boot.
+A portfolio presenting my backend experience, projects, and contact details, built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## About
 

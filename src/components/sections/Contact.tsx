@@ -125,7 +125,7 @@ export default function Contact() {
                     required
                     value={form.email}
                     onChange={handleChange}
-                    placeholder="you@example.com"
+                    placeholder="your@email.com"
                     className={inputBase}
                   />
                 </div>
