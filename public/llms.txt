@@ -1,0 +1,16 @@
+# Abanoub Wagim
+> Junior Java backend developer in Giza, Egypt. Spring Boot, REST APIs and microservices. Open to Egypt-based and remote roles.
+
+## Profiles
+- [Portfolio](https://abanoubwagim.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/abanoubwagim)
+- [GitHub](https://github.com/abanoubwagim)
+- [CV (PDF)](https://abanoubwagim.vercel.app/cv/Abanoub_Wagim.pdf)
+
+## Projects
+- [UniHub](https://github.com/abanoubwagim/unihub): graduation project; modular monolith (Java 21, Spring Boot, Spring Modulith) with JWT/OAuth2, Redis, RabbitMQ.
+- [MoonBase: 4 Days to Survive](https://github.com/abanoubwagim/junior-astronaut-mission-trainer): NASA Space Apps Challenge 2026; backend role in a team of 5.
+
+## Experience
+- Java Backend Developer Intern, Algoora Systems (Jul-Sep 2026)
+- Backend Developer (Volunteer), BookFairGo (Dec 2025-Feb 2026)
