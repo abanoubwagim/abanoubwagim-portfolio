@@ -26,7 +26,7 @@ isCurrent: false,
 },
 {
 id: 'ministry-backend',
-period: 'Dec 2025 — Feb 2026',
+period: 'Dec 2025 — Present (seasonal)',
 title: 'Backend Developer Volunteer - BookFairGo App',
 company: 'Ministry of Youth & Sports of Egypt',
 description: [
